@@ -7,6 +7,7 @@ Roll Number / PRN: 60
 Course Name: Programming Through Problem Solving (PPS)
 Branch / Department: DS / First Year (Division F)
 Academic Year: 2026-2027
+GitHub: https://github.com/atharvaborgaonkar11-sketch/PPS-Self-Learning
 
 📁 Repository Structure
 assignment1_a.c - Syntax error fix (missing ; and &)
